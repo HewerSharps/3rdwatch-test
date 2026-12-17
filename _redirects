@@ -1,0 +1,28 @@
+# Old www.3rdwatch.org addresses -> new pages (Netlify format: old, new, status).
+# /blog, /events, /global-events, /get-involved, /does-god-exist, /sprint-to-christ and
+# /the-fallen-world need no line: Netlify opens the matching .html page by itself.
+/who-we-are-at-thirdwatch                  /who-we-are.html                  301
+/our-tenets-of-faith                       /statement-of-faith.html          301
+/safe-guarding                             /safeguarding.html                301
+/compassion_project                        /compassion-project.html          301
+/harvest-field-moments                     /harvest-moments.html             301
+/iamsaved                                  /now-that-you-are-saved.html      301
+/welcome-child-of-god                      /now-that-you-are-saved.html      301
+/one-last-call-landing                     /one-last-call.html               301
+/job-adverts                               /volunteer.html                   301
+/16-week-discipleship-form                 /discipleship.html                301
+/Evangelism-Training-Registration          /evangelism-training.html         301
+/evangelism-training-registration          /evangelism-training.html         301
+/admissions                                /spirit-school.html               301
+/privacy6bf1c286                           /privacy.html                     301
+
+# Family retreats (pages removed, still listed on Upcoming Events)
+/third-watch-family-retreat-2026           /events.html                      301
+/retreat-2025---registration-form          /events.html                      301
+/familyretreatphotos                       /events.html                      301
+
+# Blog posts
+/what-is-the-authority-of-the-believer     /authority-of-the-believer.html   301
+/make-the-most-of-the-season-by-following-these-simple-guidelines      /what-is-soul-care.html      301
+/keep-in-touch-with-site-visitors-and-boost-loyalty                    /doctrine-of-salvation.html  301
+/tips-for-writing-great-posts-that-increase-your-site-traffic          /who-is-jesus-christ.html    301
